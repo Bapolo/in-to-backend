@@ -1,0 +1,20 @@
+{
+  "name": "in-to-backend",
+  "version": "1.0.0",
+  "description": "tutorial of intro to backend",
+  "homepage": "https://github.com/Bapolo/in-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/Bapolo/in-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bapolo/in-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Jesus Bapolo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
